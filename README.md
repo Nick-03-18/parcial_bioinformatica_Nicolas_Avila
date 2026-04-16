@@ -1,0 +1,2 @@
+# parcial_bioinformatica_Nicolas_Avila
+parcial bioinformática
